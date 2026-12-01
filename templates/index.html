@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio of Jagriti Gangwar, Software Development Engineer focused on backend development, Python, integrations and automation.">
+  <meta name="theme-color" content="#0b0d14">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Jagriti Gangwar | Software Engineer">
+  <meta property="og:description" content="Software Development Engineer at Volopay: Ruby on Rails, Python microservices, API integrations and workflow automation.">
+  <meta name="twitter:card" content="summary">
+  <title>Jagriti Gangwar | Software Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <div class="page-glow glow-one"></div><div class="page-glow glow-two"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Jagriti home">JG<span>.</span></a>
+    <nav class="nav" id="nav">
+      <a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle light and dark theme">☼</button>
+      <a class="button button-small button-outline" href="#contact">Let's talk <span>↗</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="status-dot"></span> SOFTWARE DEVELOPMENT ENGINEER I <span class="eyebrow-line"></span></div>
+        <p class="intro">Hi, I'm</p>
+        <h1>Jagriti<br><span class="gradient-text">Gangwar.</span></h1>
+        <h2 class="hero-role">I build <span id="typedWord">backend systems</span><span class="cursor">|</span></h2>
+        <p class="hero-description">Software engineer working across backend development, Python microservices, API integrations and workflow automation. I enjoy solving engineering problems and making production systems more reliable.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my work <span>↘</span></a>
+          <a class="button button-outline" href="{{ url_for('static', filename='Jagriti_Gangwar_Resume.pdf') }}" target="_blank" rel="noreferrer">View resume ↗</a>
+        </div>
+        <div class="social-links">
+          <a href="#contact" title="Add your GitHub profile URL">GitHub (add link) ↗</a>
+          <a href="#contact" title="Add your LinkedIn profile URL">LinkedIn (add link) ↗</a>
+          <span>India</span>
+        </div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="code-card">
+          <div class="code-top"><div class="window-dots"><i></i><i></i><i></i></div><span>developer.py</span><span class="code-lock">⌘</span></div>
+          <div class="code-body">
+            <div><span class="line-no">01</span><span class="code-purple">class</span> <span class="code-green">SoftwareEngineer</span>:</div>
+            <div><span class="line-no">02</span>&nbsp;&nbsp;<span class="code-purple">def</span> <span class="code-blue">build</span>(self):</div>
+            <div><span class="line-no">03</span>&nbsp;&nbsp;&nbsp;&nbsp;skills = [</div>
+            <div><span class="line-no">04</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-orange">"Python"</span>,</div>
+            <div><span class="line-no">05</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-orange">"APIs"</span>,</div>
+            <div><span class="line-no">06</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-orange">"Automation"</span></div>
+            <div><span class="line-no">07</span>&nbsp;&nbsp;&nbsp;&nbsp;]</div>
+            <div><span class="line-no">08</span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-purple">return</span> <span class="code-green">reliable_solutions</span></div>
+            <div class="code-output"><span class="output-dot"></span> Ready to build something useful.</div>
+          </div>
+        </div>
+        <div class="float-chip chip-python"><span>⌘</span> Python</div>
+        <div class="float-chip chip-api"><span>↗</span> API integrations</div>
+        <div class="float-chip chip-debug"><span>✓</span> Problem solving</div>
+      </div>
+      <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="section-wrap section-block" id="about">
+      <div class="section-kicker">01 / ABOUT</div>
+      <div class="section-heading-row">
+        <h2 class="section-title">A little about <span class="gradient-text">me.</span></h2>
+        <p class="section-lead">Curious by nature. Engineer by practice.</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-main">
+          <p class="large-copy">I’m a Software Development Engineer I at <strong>Volopay</strong>, building and improving software used in real business workflows.</p>
+          <p>My work includes backend services, REST APIs, third-party integrations, microservices and workflow automation. I also contribute to frontend-backend integration and smaller frontend changes when needed.</p>
+          <p>I started at Volopay as a Software Development Intern in November 2024 and moved into a full-time SDE I role in July 2025. Since then I've worked on features end to end, from understanding requirements and designing schemas and APIs to deployment and post-release support.</p>
+          <p>I enjoy debugging complex issues, investigating production problems, reading through logs, identifying root causes and working towards reliable fixes.</p>
+          <div class="stat-row">
+            <div class="stat"><strong>Nov 2024</strong><span>Joined Volopay</span></div>
+            <div class="stat"><strong>3</strong><span>Third-party integrations</span></div>
+            <div class="stat"><strong>2</strong><span>Microservices built</span></div>
+          </div>
+        </div>
+        <div class="about-facts">
+          <div class="fact-card"><span class="fact-number">01</span><strong>Backend first</strong><p>Services, APIs and business logic</p></div>
+          <div class="fact-card"><span class="fact-number">02</span><strong>Integration minded</strong><p>Connecting platforms and workflows</p></div>
+          <div class="fact-card"><span class="fact-number">03</span><strong>Production focused</strong><p>Debugging, issue resolution and RCA</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-wrap section-block" id="experience">
+      <div class="section-kicker">02 / EXPERIENCE</div>
+      <div class="section-heading-row"><h2 class="section-title">Where I've <span class="gradient-text">worked.</span></h2></div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-date">JUL 2025 — PRESENT</div>
+          <div class="timeline-content">
+            <div class="timeline-title"><h3>Software Development Engineer I</h3><span class="tag">Full-time</span></div>
+            <p class="company">Volopay</p>
+            <p class="timeline-description">I work on the backend of a spend-management platform used for real business workflows, owning features from requirements through deployment and supporting them in production.</p>
+            <div class="work-grid">
+              <div class="work-item">
+                <h4><span>01</span> Backend development</h4>
+                <p>Build and maintain backend services and application components in Ruby on Rails with PostgreSQL, covering business logic, data handling and the day-to-day maintenance that keeps features dependable.</p>
+              </div>
+              <div class="work-item">
+                <h4><span>02</span> APIs &amp; third-party integrations</h4>
+                <p>Design and integrate REST APIs with external platforms to support business and product workflows, including WhatsApp integration for Volopay and BambooHR integration for user invitation workflows.</p>
+              </div>
+              <div class="work-item">
+                <h4><span>03</span> Microservices &amp; automation</h4>
+                <p>Build standalone microservices, including a Python Form Builder and an AI-assisted merchant name sanitization service, and automate business processes.</p>
+              </div>
+              <div class="work-item">
+                <h4><span>04</span> Production support &amp; RCA</h4>
+                <p>Investigate production issues through debugging and log analysis, trace them to a root cause, and ship fixes for production-level defects to keep the application stable.</p>
+              </div>
+              <div class="work-item">
+                <h4><span>05</span> Frontend integration</h4>
+                <p>Work across the frontend-backend boundary, wiring APIs into the UI and making minor frontend enhancements when a feature needs them.</p>
+              </div>
+              <div class="work-item">
+                <h4><span>06</span> Cross-team delivery</h4>
+                <p>Collaborate with cross-functional teams to implement and support end-to-end product features, from requirements discussions to release and follow-up.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-date">NOV 2024 — MAY 2025</div>
+          <div class="timeline-content">
+            <div class="timeline-title"><h3>Software Development Intern</h3><span class="tag tag-muted">Internship</span></div>
+            <p class="company">Volopay</p>
+            <p class="timeline-description">Joined the engineering team as an intern and worked on application development and backend engineering, learning the codebase, the product domain and the team's delivery process. This internship led into my full-time SDE I role.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-wrap section-block" id="projects">
+      <div class="section-kicker">03 / SELECTED WORK</div>
+      <div class="section-heading-row projects-heading">
+        <h2 class="section-title">Things I've <span class="gradient-text">built.</span></h2>
+        <div class="filters" id="filters">
+          <button class="filter active" data-filter="all">All</button>
+          <button class="filter" data-filter="backend">Backend</button>
+          <button class="filter" data-filter="integrations">Integrations</button>
+          <button class="filter" data-filter="ai">AI</button>
+        </div>
+      </div>
+      <div class="project-grid">
+        <article class="project-card featured" data-category="backend">
+          <div class="project-top"><span class="project-index">01</span><span class="project-type">MICROSERVICE</span></div>
+          <div class="project-icon icon-python">Py</div>
+          <h3>Python Form Builder Microservice</h3>
+          <p>A standalone Form Builder service, built from scratch, that lets business workflows be configured through APIs instead of being hard-coded into the main application.</p>
+          <div class="project-detail">
+            <h4>What I did</h4>
+            <ul>
+              <li>Designed and developed the microservice from scratch as an independent service.</li>
+              <li>Created the database schemas that model configurable forms and the data behind them.</li>
+              <li>Built the backend REST APIs that the product uses to define and run configurable business workflows.</li>
+              <li>Contributed across the full lifecycle, from gathering requirements through to deployment.</li>
+            </ul>
+          </div>
+          <div class="project-tags"><span>Python</span><span>REST APIs</span><span>Database design</span><span>Microservices</span></div>
+        </article>
+        <article class="project-card" data-category="integrations">
+          <div class="project-top"><span class="project-index">02</span><span class="project-type">INTEGRATION</span></div>
+          <div class="project-icon icon-chat">↗</div>
+          <h3>WhatsApp Integration</h3>
+          <p>Connected Volopay with WhatsApp so the product can work with an external communication platform.</p>
+          <div class="project-detail">
+            <h4>What I did</h4>
+            <ul>
+              <li>Worked on the backend side of the WhatsApp integration for Volopay.</li>
+              <li>Integrated with the external platform's APIs to support product workflows.</li>
+            </ul>
+          </div>
+          <div class="project-tags"><span>API integration</span><span>Ruby on Rails</span><span>Backend</span></div>
+        </article>
+        <article class="project-card" data-category="integrations">
+          <div class="project-top"><span class="project-index">03</span><span class="project-type">HRIS INTEGRATION</span></div>
+          <div class="project-icon icon-hr">HR</div>
+          <h3>BambooHR User Invitations</h3>
+          <p>Integrated BambooHR with Volopay so people already in the HR system can be invited onto the platform.</p>
+          <div class="project-detail">
+            <h4>What I did</h4>
+            <ul>
+              <li>Worked on the BambooHR integration that powers user invitation workflows between the two systems.</li>
+              <li>Automated the invitation flow so it doesn't depend on manual user set-up.</li>
+            </ul>
+          </div>
+          <div class="project-tags"><span>BambooHR</span><span>API integration</span><span>Automation</span></div>
+        </article>
+        <article class="project-card" data-category="ai">
+          <div class="project-top"><span class="project-index">04</span><span class="project-type">AI-POWERED SERVICE</span></div>
+          <div class="project-icon icon-ai">✳</div>
+          <h3>Merchant Name Sanitization Service</h3>
+          <p>A service that standardizes merchant names across financial transactions, so the same merchant shows up consistently.</p>
+          <div class="project-detail">
+            <h4>What I did</h4>
+            <ul>
+              <li>Developed the service to clean and standardize raw merchant names.</li>
+              <li>Integrated external APIs and OpenAI-based processing.</li>
+              <li>Structured the processing as a multi-level fallback: if one level can't resolve a name, the next one takes over.</li>
+            </ul>
+          </div>
+          <div class="project-tags"><span>Microservices</span><span>OpenAI API</span><span>REST APIs</span><span>Fallback design</span></div>
+        </article>
+        <article class="project-card" data-category="integrations">
+          <div class="project-top"><span class="project-index">05</span><span class="project-type">PAYMENTS</span></div>
+          <div class="project-icon icon-air">↔</div>
+          <h3>Airwallex Shared Cards Integration</h3>
+          <p>Backend support for shared corporate cards, built on the Airwallex API, covering the full card lifecycle.</p>
+          <div class="project-detail">
+            <h4>What I did</h4>
+            <ul>
+              <li>Developed backend functionality for shared cards, including creation, updates and lifecycle workflows.</li>
+              <li>Implemented validations and permission checks so cards are managed reliably and only by the right people.</li>
+            </ul>
+          </div>
+          <div class="project-tags"><span>Ruby on Rails</span><span>REST APIs</span><span>Validations</span><span>Permissions</span></div>
+        </article>
+        <article class="project-card" data-category="backend">
+          <div class="project-top"><span class="project-index">06</span><span class="project-type">ENGINEERING</span></div>
+          <div class="project-icon icon-debug">⌁</div>
+          <h3>Production Issue Resolution</h3>
+          <p>Ongoing work keeping the application stable by investigating and fixing issues found in production.</p>
+          <div class="project-detail">
+            <h4>What I do</h4>
+            <ul>
+              <li>Debug application behaviour and analyse logs to narrow down what went wrong.</li>
+              <li>Perform root cause analysis rather than patching symptoms.</li>
+              <li>Fix production-level defects and support ongoing stability and maintenance.</li>
+            </ul>
+          </div>
+          <div class="project-tags"><span>Debugging</span><span>Log analysis</span><span>RCA</span><span>Production support</span></div>
+        </article>
+      </div>
+      <p class="project-note">These are the projects I've worked on at Volopay. Internal implementation details are kept high-level here, but I'm happy to talk through the approach and trade-offs.</p>
+    </section>
+
+    <section class="section-wrap section-block" id="skills">
+      <div class="section-kicker">04 / TOOLKIT</div>
+      <div class="section-heading-row"><h2 class="section-title">Tools of the <span class="gradient-text">trade.</span></h2></div>
+      <div class="skills-layout">
+        <div class="skill-group"><div class="skill-group-head"><span>01</span><h3>Languages</h3></div><div class="skill-list"><span>Python</span><span>Ruby</span><span>Java</span><span>SQL</span></div></div>
+        <div class="skill-group"><div class="skill-group-head"><span>02</span><h3>Backend</h3></div><div class="skill-list"><span>Ruby on Rails</span><span>REST APIs</span><span>Microservices</span></div></div>
+        <div class="skill-group"><div class="skill-group-head"><span>03</span><h3>Data & Cloud</h3></div><div class="skill-list"><span>PostgreSQL</span><span>MySQL</span><span>AWS</span></div></div>
+        <div class="skill-group"><div class="skill-group-head"><span>04</span><h3>Frontend & Tools</h3></div><div class="skill-list"><span>ReactJS</span><span>JavaScript</span><span>HTML/CSS</span><span>Git</span></div></div>
+        <div class="skill-group"><div class="skill-group-head"><span>05</span><h3>Engineering</h3></div><div class="skill-list"><span>API integrations</span><span>Workflow automation</span><span>Debugging</span><span>RCA</span></div></div>
+      </div>
+    </section>
+
+    <section class="section-wrap section-block education-block" id="education">
+      <div class="section-kicker">05 / EDUCATION</div>
+      <div class="education-card">
+        <div><span class="education-year">2021 — 2025</span><h3>Bachelor of Technology</h3><p>Computer Science and Engineering (Data Science)</p><p class="company">ABES Engineering College (AKTU)</p></div>
+        <div class="education-score"><strong>7.6</strong><span>CGPA</span></div>
+      </div>
+      <div class="edu-grid">
+        <div class="edu-panel">
+          <h4>School</h4>
+          <p>Shambhu Dayal Public School</p>
+          <p class="edu-sub">Class XII: 90% (2021) · Class X: 94% (2019)</p>
+        </div>
+        <div class="edu-panel">
+          <h4>Achievements</h4>
+          <p>4-star Problem Solving rating on HackerRank</p>
+          <p class="edu-sub">Participated in E-Contest Reverse Coding X, conducted by IIT Madras</p>
+        </div>
+        <div class="edu-panel edu-wide">
+          <h4>Certifications</h4>
+          <div class="skill-list cert-list">
+            <span>AWS Cloud Computing Certificate (Sem 1 &amp; 2)</span><span>AWS Cloud Practitioner Essentials</span><span>AWS Security Hub</span><span>Introduction to Cloud 101</span><span>Cisco CCNAv7: Intro to Networks</span><span>HackerRank Problem Solving</span><span>HackerRank SQL</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="section-wrap contact-inner">
+        <div class="section-kicker">06 / CONTACT</div>
+        <h2>Have something<br>interesting in <span class="gradient-text">mind?</span></h2>
+        <p>I'm always happy to connect, exchange ideas and talk about software engineering.</p>
+        <div class="contact-actions">
+          <a class="button button-primary" href="mailto:jagritigangwar06@gmail.com">Say hello <span>↗</span></a>
+          <button class="button button-outline" id="copyEmail" data-email="jagritigangwar06@gmail.com">Copy email <span>▣</span></button>
+        </div>
+        <div class="contact-meta"><a href="mailto:jagritigangwar06@gmail.com">jagritigangwar06@gmail.com</a><span>India</span><span>© <span id="year"></span> Jagriti Gangwar</span></div>
+      </div>
+    </section>
+  </main>
+  <button id="backTop" class="back-top" aria-label="Back to top">↑</button>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
