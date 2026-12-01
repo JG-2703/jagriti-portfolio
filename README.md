@@ -86,7 +86,7 @@ All optional; defaults work out of the box.
 
 Everything lives in `templates/index.html`.
 
-- **Links:** replace the GitHub and LinkedIn placeholders in the hero's `social-links` block.
+- **Links:** GitHub, LinkedIn, HackerRank and Code360 profile links live in the hero's `social-links` block.
 - **Experience:** edit the `work-item` blocks under the Experience section.
 - **Projects:** each project is an `<article class="project-card">`. Set `data-category` to `backend`, `integrations` or `ai` so the filter buttons work.
 - **Resume:** replace `static/Jagriti_Gangwar_Resume.pdf` with the latest version.
